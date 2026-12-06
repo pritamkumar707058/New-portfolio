@@ -98,15 +98,3 @@ p{
     transition: 0.4s;
     transform: translateY(-5px);
 }
-footer p{ 
-    border-bottom: black solid 2px;
-    text-align: center;
-    padding-left: 30px;
-    padding-right: 30px;
-    margin-left:50px ;
-    margin-right:50px ;
-    margin-top: 95px;
-    font-size: 12px;
-    align-items:end;
-    color: #636064cf;
-}
