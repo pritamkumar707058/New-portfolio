@@ -2,12 +2,15 @@
 margin-left: 60px;
 margin-right: 40px;
 }
+header{
+    margin-bottom: 38px;
+}
 h1{
     display: inline-block;
      color:rgb(174 143 143);
      font-size:70px;
-     margin-bottom: 40px;
-     border-bottom: 2px solid rgb(174 143 143);
+     margin-top: 32px;
+     margin-bottom: 20px;
 }
 h3{
     display: flex;
@@ -36,4 +39,7 @@ p{
 #education{
     margin-left: 60px;
 margin-right: 40px;
+}
+footer{
+    margin-top: 25px;
 }
