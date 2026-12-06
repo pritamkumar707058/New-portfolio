@@ -2,10 +2,12 @@
 margin-left: 60px;
 margin-right: 40px;
 }
-#experience h1{
+h1{
+    display: inline-block;
      color:rgb(174 143 143);
      font-size:70px;
      margin-bottom: 40px;
+     border-bottom: 2px solid rgb(174 143 143);
 }
 h3{
     display: flex;
@@ -30,4 +32,8 @@ h4{
 p{
     font-size:16px;
      margin-bottom: 5px;
+}
+#education{
+    margin-left: 60px;
+margin-right: 40px;
 }
