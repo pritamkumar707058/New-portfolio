@@ -99,11 +99,14 @@ p{
     transition: 0.4s;
     transform: translateY(-5px);
 }
+h4{
+    font-size:22px;
+}
 footer{
     display: flex;
     justify-content: flex-end;
     margin-right: 35px;
-    margin-top:103px;
+    margin-top:168px;
     color: rgb(139, 138, 138);
     font-size: 12px;
 }
